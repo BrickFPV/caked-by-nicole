@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Caked by Nicole — Custom Cakes & Treats | Brooklyn, NY</title>
+  <meta name="description" content="Custom celebration cakes and handcrafted treats in Brooklyn, New York.">
+  <link rel="stylesheet" href="font.css">
+  <link rel="stylesheet" href="menu.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="menu.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-header-wrap">
+    <header class="site-header container">
+      <nav class="menu top-nav" data-ts-menu="Menu" aria-label="Main navigation">
+        <a href="#top" rel="home" class="brand" aria-current="page">Caked by Nicole</a>
+        <a href="#offerings">Treats</a>
+        <a href="#contact" data-ts-keep class="nav-cta">Order Inquiry</a>
+      </nav>
+    </header>
+  </div>
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="hero-location">Brooklyn, New York · Custom Cakes & Treats</p>
+        <h1 class="ts-title hero-title">Custom celebration cakes baked in Brooklyn.</h1>
+        <p class="hero-lead">Handcrafted birthday cakes, tiered celebration cakes, and matching treat boxes made to order in Brooklyn, NY.</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#contact">Start a Cake Inquiry</a>
+          <a class="btn-ghost" href="#offerings">View Offerings</a>
+        </div>
+        <dl class="hero-facts">
+          <div><dt>Brooklyn, NY</dt><dd>Local pickup & event orders</dd></div><div><dt>Custom Designs</dt><dd>Birthdays, showers & milestones</dd></div><div><dt>Baked Fresh</dt><dd>Made to order from scratch</dd></div>
+        </dl>
+      </div>
+      <div class="hero-media">
+        <div class="hero-main-photo">
+          <img src="assets/cake-before.jpg" width="1248" height="832" alt="Whole artisan baked cake on a matte ceramic cake stand" fetchpriority="high">
+        </div>
+        <div class="hero-sub-strip">
+          <img src="assets/cake-after.jpg" width="1248" height="832" alt="Sliced artisan cake plated in morning light">
+          <img src="assets/counter-spread.jpg" width="1248" height="832" alt="Freshly baked small-batch pastries arranged on linen">
+        </div>
+      </div>
+    </div>
+  </section>
+  <main id="main">
+    <section class="section section-light" id="offerings" aria-labelledby="offerings-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="ts-title section-title" id="offerings-title">Cakes & custom treats</h2>
+          <p class="section-sub">Every order is customized around your event date, theme, and guest count.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <h3 class="card-title">Custom Birthday & Milestone Cakes</h3>
+            <p class="card-desc">Bespoke buttercream and custom-styled cakes built for Brooklyn celebrations.</p>
+            <ul class="check-list"><li>Custom color palettes & inscriptions</li><li>Tailored flavors and fillings</li><li>Advance inquiry recommended for weekends</li></ul>
+            <button type="button" class="card-select-btn" data-pick="Custom Birthday Cake">Select for quote</button>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Cupcakes & Matching Treats</h3>
+            <p class="card-desc">Coordinated cupcake dozens and sweet treats designed to match your cake theme.</p>
+            <ul class="check-list"><li>Baked fresh right before pickup</li><li>Ideal for showers, offices & parties</li><li>Custom box counts available</li></ul>
+            <button type="button" class="card-select-btn" data-pick="Cupcakes & Matching Treats">Select for quote</button>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Bridal & Baby Shower Cakes</h3>
+            <p class="card-desc">Clean, photo-ready centerpiece cakes and dessert spreads for intimate events.</p>
+            <ul class="check-list"><li>Planned around your guest list</li><li>Elegant, modern piping styles</li><li>Direct email consultation</li></ul>
+            <button type="button" class="card-select-btn" data-pick="Shower / Event Cake">Select for quote</button>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Seasonal Treat Boxes</h3>
+            <p class="card-desc">Curated small-batch dessert boxes for holidays and gifting across Brooklyn.</p>
+            <ul class="check-list"><li>Limited seasonal flavors</li><li>Gift-ready packaging</li><li>Email ahead to check current drops</li></ul>
+            <button type="button" class="card-select-btn" data-pick="Seasonal Treat Box">Select for quote</button>
+          </article></div>
+      </div>
+    </section>
+    <section class="section section-dark" id="contact" aria-labelledby="contact-title">
+      <div class="container booking-layout">
+        <div>
+          <h2 class="ts-title section-title" id="contact-title">Inquire for your date</h2>
+          <p class="section-sub">Pick your treat type and share your event date and guest count.</p>
+          <div class="builder-group">
+            <span class="builder-label">1. Choose option</span>
+            <div class="pill-row" role="group" aria-label="Choose option"><button type="button" class="opt-btn" data-choice="Custom Birthday Cake" aria-pressed="true">Custom Birthday Cake</button><button type="button" class="opt-btn" data-choice="Cupcakes & Matching Treats" aria-pressed="false">Cupcakes & Matching Treats</button><button type="button" class="opt-btn" data-choice="Shower / Event Cake" aria-pressed="false">Shower / Event Cake</button><button type="button" class="opt-btn" data-choice="Seasonal Treat Box" aria-pressed="false">Seasonal Treat Box</button></div>
+          </div>
+          <div class="builder-group">
+            <label class="builder-label" for="note-input">2. Event date, guest count & theme (optional)</label>
+            <input id="note-input" class="text-input" type="text" placeholder="e.g. Feb 15 in Brooklyn, 20 guests, vanilla raspberry" autocomplete="off">
+          </div>
+        </div>
+        <aside class="summary-card" aria-label="Ready message">
+          <h3 class="summary-heading">Ready to send</h3>
+          <p class="summary-preview" id="msg-preview"></p>
+          <div class="summary-actions">
+            <a id="email-link" class="btn-primary btn-full" href="mailto:cakedbynicole@gmail.com">Email cakedbynicole@gmail.com</a>
+          </div>
+          <p class="summary-note">Brooklyn, NY · Email: <a href="mailto:cakedbynicole@gmail.com">cakedbynicole@gmail.com</a></p>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Caked by Nicole</strong> · Brooklyn, New York · Custom Cakes & Treats</p>
+      <p><a href="mailto:cakedbynicole@gmail.com">cakedbynicole@gmail.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
